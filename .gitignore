@@ -9,3 +9,5 @@ xcuserdata/
 timeline.xctimeline
 playground.xcworkspace
 .build/
+config.bat
+node_modules
